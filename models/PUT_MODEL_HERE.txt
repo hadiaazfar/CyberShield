@@ -1,0 +1,1 @@
+Copy phone_call_scam_model.joblib into this folder. Do not rename it.
